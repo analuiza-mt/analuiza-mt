@@ -1,8 +1,8 @@
 # ˚₊‧꒰ა Welcome to my corner of the internet ໒꒱ ‧₊˚
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)" width="180" alt="Cat typing on a computer">
+<img src="https://i.pinimg.com/736x/f3/16/d5/f316d572d576aa153df1c0c4f96671f7.jpg" width="220" alt="Scary Cat">
 
 # ana luiza.exe
 
@@ -10,9 +10,9 @@
 
 *just a girl who loves technology, coffee and turning ideas into code.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=soft&color=0:17151F,100:383044&height=90&section=header&text=Hello,%20World!&fontSize=30&fontColor=E6DCEF&animation=fadeIn](https://capsule-render.vercel.app/api?type=soft\&color=0:17151F,100:383044\&height=90\&section=header\&text=Hello,%20World!\&fontSize=30\&fontColor=E6DCEF\&animation=fadeIn)" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:17151F,100:383044&height=90&section=header&text=Hello,%20World!&fontSize=30&fontColor=E6DCEF&animation=fadeIn" width="100%">
 
-\</div>
+</div>
 
 ---
 
@@ -44,13 +44,15 @@ I'm currently developing my programming skills and looking forward to growing as
 
 **Languages**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,python,java,c,cpp,sql](https://skillicons.dev/icons?i=html,css,js,python,java,c,cpp,sql)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,cpp,sql" />
+</p>
 
 **Tools & Technologies**
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,react,vite,mysql,figma](https://skillicons.dev/icons?i=git,github,vscode,react,vite,mysql,figma)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,react,vite,mysql,figma" />
+</p>
 
 ### ♡ currently learning
 
@@ -65,42 +67,32 @@ Here are some projects I've been working on:
 
 > More projects coming soon... stay tuned! ♡
 
-\<!-- Add your repositories here as you publish them -->
-
-### ♡ github statistics
-
-\<div align="center">
-
-\<img height="160em" src="[https://github-readme-stats.vercel.app/api?username=analuiza-mt&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=analuiza-mt\&show_icons=true\&theme=midnight-purple\&hide_border=true\&include_all_commits=true)"/>
-
-\<img height="160em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=analuiza-mt&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=analuiza-mt\&layout=compact\&theme=midnight-purple\&hide_border=true)"/>
-
-\<img src="[https://streak-stats.demolab.com?user=analuiza-mt&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=analuiza-mt\&theme=midnight-purple\&hide_border=true)" width="65%"/>
-
-\</div>
+<!-- Add your repositories here as you publish them -->
 
 ### ♡ let's connect!
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/analuiza-mt](https://github.com/analuiza-mt)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/analuiza-mt">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/ana-luiza-magalh%C3%A3es-teixeira-ba3473357/](https://www.linkedin.com/in/ana-luiza-magalh%C3%A3es-teixeira-ba3473357/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="https://www.linkedin.com/in/ana-luiza-magalh%C3%A3es-teixeira-ba3473357/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)" width="90">
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="90" alt="Coding cat">
 
 **Thanks for stopping by!**
 
 *compiling dreams into reality...*
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:383044,100:17151F&height=35&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:383044,100:17151F\&height=35\&section=footer)" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:383044,100:17151F&height=35&section=footer" width="100%">
 
-\</div>
+</div>
