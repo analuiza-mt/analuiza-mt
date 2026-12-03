@@ -1,16 +1,9 @@
 # 🚀 Oii, eu sou a Ana Luiza!
 
 💻 **Dev em construção**  
-📚 Técnica em Informática | Estudante de Tecnologia  
+📚 Estudante de Ciência da Comoutação 
 ⚛️ Front-end em aprendizado, explorando o back-end  
-🚀 Aprendendo um commit por vez  
 
----
-
-## ✨ Sobre mim
-- 👩‍💻 Apaixonada por tecnologia e programação  
-- 📘 Sempre estudando e criando projetos para evoluir  
-- 💡 Curiosa, persistente e focada em aprender na prática  
 
 ---
 
