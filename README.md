@@ -1,10 +1,11 @@
-# ˚₊‧꒰ა Welcome to my corner of the internet ໒꒱ ‧₊˚
+<div align="center">
+<h1>˚₊‧꒰ა Welcome to my corner of the internet ໒꒱ ‧₊˚</h1> 
+</div>
 
 <div align="center">
-
 <img src="https://i.pinimg.com/736x/f3/16/d5/f316d572d576aa153df1c0c4f96671f7.jpg" width="220" alt="Scary Cat">
 
-# ana luiza.exe
+# ana luiza
 
 **Computer Science Student | Aspiring Software Developer**
 
@@ -26,10 +27,12 @@ const ana = {
         "Software Development",
         "Front-End Development",
         "Creative Projects",
-        "Technology"
+        "Technology",
+        "Data Scientist",
+        "Back-End Development"
     ],
-    currentlyLearning: ["React", "Java", "C"],
-    hobbies: ["Music", "Games", "Reading", "Drawing"],
+    currentlyLearning: ["React", "Java", "C", "Assembly"],
+    hobbies: ["Music", "Reading"],
     motto: "Always learning, always building."
 };
 ```
